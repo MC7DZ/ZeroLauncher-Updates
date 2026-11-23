@@ -1,21 +1,26 @@
 {
   "windows": {
-    "version": "2.3.0",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.0/Zero.Launcher.exe",
+    "version": "2.3.1",
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.1/Zero.Launcher.exe",
     "size_mb": 9.26,
     "changelog": [
       "update your Version to see the changelogs"
     ]
   },
   "linux": {
-    "version": "2.3.0",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.0/ZeroLauncher_2.3.0_amd64.AppImage",
+    "version": "2.3.1",
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.1/ZeroLauncher_2.3.1_amd64.AppImage",
     "size_mb": 80.00,
     "changelog": [
       "update your Version to see the changelogs"
     ]
   },
   "logs": {
+    "2.3.1": [
+      "add some more Features ",
+      "fix some bugs",
+      "add more options in the settings"
+    ],
     "2.3.0": [
       "fixed shortcut launch freeze and overlay window layering",
       "improved tray icon responsiveness on single and double click",
