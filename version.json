@@ -1,21 +1,28 @@
 {
   "windows": {
     "version": "2.3.1",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.1/Zero.Launcher.exe",
-    "size_mb": 9.26,
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.2/Zero.Launcher.exe",
+    "size_mb": 17.57,
     "changelog": [
       "update your Version to see the changelogs"
     ]
   },
   "linux": {
-    "version": "2.3.1",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.1/ZeroLauncher_2.3.1_amd64.AppImage",
-    "size_mb": 80.00,
+    "version": "2.3.2",
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.2/ZeroLauncher_2.3.2_amd64.AppImage",
+    "size_mb": 82.27,
     "changelog": [
       "update your Version to see the changelogs"
     ]
   },
   "logs": {
+    "2.3.2": [
+      "fixed some issues ",
+      "redesigned the Create New Instance menu",
+      "improve modpack extractor",
+      "add curseforge worlds to discover section",
+      "now when launcher is on system tray it will use way much lower ram"
+    ],
     "2.3.1": [
       "add some more Features ",
       "fix some bugs",
