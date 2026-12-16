@@ -1,21 +1,32 @@
 {
   "windows": {
-    "version": "2.3.2",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.2/Zero.Launcher.exe",
-    "size_mb": 17.57,
+    "version": "2.3.3",
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.3/Zero.Launcher.exe",
+    "size_mb": 17.6,
     "changelog": [
       "update your Version to see the changelogs"
     ]
   },
   "linux": {
-    "version": "2.3.2",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.2/ZeroLauncher_2.3.2_amd64.AppImage",
-    "size_mb": 82.27,
+    "version": "2.3.3",
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.3/ZeroLauncher_2.3.3_amd64.AppImage",
+    "size_mb": 82.3,
     "changelog": [
       "update your Version to see the changelogs"
     ]
   },
   "logs": {
+    "2.3.3": [
+      "added instances Custom Icons",
+      "reworked the loading screen",
+      "optimized mods loading",
+      "fixed some crashes",
+      "fixed some false crash reports",
+      "removed update all mods button because it was glitching",
+      "fixed some bugs with system tray",
+      "fixed some bugs with the downloads manager",
+      "remaked Accounts Manager open/close animation"
+    ],
     "2.3.2": [
       "fixed some issues ",
       "redesigned the Create New Instance menu",
