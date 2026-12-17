@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 52" role="img" aria-label="Available on CurseForge">
+  <defs>
+    <linearGradient id="curseForgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1810" />
+      <stop offset="52%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#090C10" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="214" height="52" rx="11" fill="url(#curseForgeGrad)" />
+
+  <rect x="0.5" y="0.5" width="213" height="51" rx="10.5"
+        fill="none" stroke="#F16436" stroke-opacity="0.5" stroke-width="1.2"
+        stroke-dasharray="60 460">
+    <animate attributeName="stroke-dashoffset" from="-95" to="-615"
+             dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(22, 9.36) scale(0.13)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+                        values="0 0; 0 -9.5; 0 0" dur="3s" begin="-2.2s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+                          values="0 130 128; 4 130 128; 0 130 128; -4 130 128; 0 130 128"
+                          dur="6s" begin="-4.5s" repeatCount="indefinite"/>
+        <path fill="#F16436" d="M196.422 98.77S247.874 90.623 256 66.858h-78.819V48H4l21.334 24.862v25.473s53.83-2.811 74.653 13.047c28.502 26.532-32.058 62.397-32.058 62.397l-10.384 34.512c16.239-15.529 47.188-35.618 103.933-34.65-21.594 6.854-43.307 17.56-60.211 34.65h114.71l-10.802-34.512s-83.139-49.235-8.753-75.005v-.004Z"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="64" y="21" fill="#F59775" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    <tspan>AVAILABLE ON<animate attributeName="opacity" values="1;0.65;1" dur="2.5s" begin="-1.7s" repeatCount="indefinite"/></tspan>
+  </text>
+
+  <text x="64" y="40" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700">CurseForge</text>
+</svg>
