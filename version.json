@@ -8,8 +8,8 @@
     ]
   },
   "linux": {
-    "version": "2.3.4",
-    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.4/ZeroLauncher_2.3.4_amd64.appimage",
+    "version": "2.3.5",
+    "url": "https://github.com/MC7DZ/Zero-Launcher/releases/download/v2.3.4/ZeroLauncher_2.3.5_amd64.appimage",
     "size_mb": 82.3,
     "changelog": [
       "update your Version to see the changelogs"
@@ -17,6 +17,9 @@
   },
   "force": [],
   "logs": {
+    "2.3.5": [
+      "fixed and improved linux updates"
+    ],
     "2.3.4": [
       "Better update system for linux",
       "fixed some issues with export mods and import mods",
